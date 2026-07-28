@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korzinka — Onlayn supermarket va tezkor yetkazib berish</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- CSS Fayli -->
+     <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+
+    <!-- ==========================================================================
+         1. TOP ANNOUNCEMENT BAR
+         ========================================================================== -->
+    <div class="top-bar">
+        <div class="container top-bar-container">
+            <div class="top-left">
+                <span class="delivery-address">📍 Yetkazib berish manzili: <strong>Toshkent, Chilonzor t.</strong></span>
+                <span class="work-hours">⏰ Ish vaqti: 24/7</span>
+            </div>
+            <div class="top-center">
+                <span class="plus-promo">💳 Korzinka Plus bilan har bir xariddan 3% gacha keshbek oling!</span>
+            </div>
+            <div class="top-right">
+                <a href="#" class="top-link">Do'konlar manzillari</a>
+                <a href="#" class="top-link">Vakansiyalar</a>
+                <a href="#" class="top-link">Korporativ mijozlarga</a>
+                <div class="lang-switch">
+                    <span class="active">O'z</span>
+                    <span>Рус</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         2. MAIN NAVIGATION HEADER
+         ========================================================================== -->
+    <header class="main-header">
+        <div class="container header-container">
+            
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <span class="logo-text">korzinka</span>
+                <span class="logo-dot"></span>
+            </a>
+
+            <!-- Katalog Tugmasi -->
+            <button class="catalog-btn">
+                <span class="burger-icon">☰</span>
+                <span>Katalog</span>
+            </button>
+
+            <!-- Qidiruv Tizimi -->
+            <div class="search-container">
+                <input type="text" placeholder="Supermarketdan mahsulotlarni qidirish (masalan: Sut, Olma, Non...)">
+                <button class="search-btn">
+                    <span>🔍</span>
+                </button>
+            </div>
+
+            <!-- Foydalanuvchi Amallari -->
+            <div class="header-user-actions">
+                <a href="#" class="user-action-btn">
+                    <span class="icon">💳</span>
+                    <span class="text">Plus Karta</span>
+                </a>
+                <a href="#" class="user-action-btn">
+                    <span class="icon">👤</span>
+                    <span class="text">Kirish</span>
+                </a>
+                <a href="#" class="user-action-btn">
+                    <span class="icon">❤️</span>
+                    <span class="text">Tanlanganlar</span>
+                    <span class="badge">3</span>
+                </a>
+                <a href="#" class="user-action-btn cart-action">
+                    <span class="icon">🛒</span>
+                    <span class="text">Savat</span>
+                    <span class="badge badge-cart">5</span>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+         3. CATEGORIES NAVIGATION MENU
+         ========================================================================== -->
+    <nav class="categories-bar">
+        <div class="container">
+            <ul class="categories-menu">
+                <li><a href="#" class="cat-sale">🔥 Chegirmalar va Aksiyalar</a></li>
+                <li><a href="#">🍎 Mevalar va Sabzavotlar</a></li>
+                <li><a href="#">🥛 Sut va Tuxum</a></li>
+                <li><a href="#">🥩 Go'sht va Parranda</a></li>
+                <li><a href="#">🍞 Non va Shirinliklar</a></li>
+                <li><a href="#">🧃 Ichimliklar va Sharbatlar</a></li>
+                <li><a href="#">🧀 Pishloq va Kolbasa</a></li>
+                <li><a href="#">🍫 Muzqaymoq va Shokolad</a></li>
+                <li><a href="#">🧼 Maishiy Kimyo</a></li>
+                <li><a href="#">👶 Bolalar Mahsulotlari</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==========================================================================
+         4. HERO BANNER / SLIDER
+         ========================================================================== -->
+    <section class="hero-banner">
+        <div class="container">
+            <div class="banner-box">
+                <div class="banner-text-content">
+                    <span class="banner-tag">Korzinka Go Tezkor Yetkazish</span>
+                    <h1>Yangi uzilgan mahsulotlar 45 daqiqada eshigingiz oldida!</h1>
+                    <p>Birinchi buyurtmangiz uchun 30 000 so'm chegirma promokod orqali: <strong>KORZINKA2026</strong></p>
+                    <a href="#offers" class="banner-action-btn">Xaridni Boshlash</a>
+                </div>
+                <div class="banner-media">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1000" alt="Korzinka Mahsulotlari">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. TOP CATEGORIES CARDS
+         ========================================================================== -->
+    <section class="top-categories">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Ommabop Bo'limlar</h2>
+            </div>
+            <div class="categories-grid">
+                
+                <a href="#" class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?q=80&w=300" alt="Mevalar">
+                    <h3>Mevalar va Sabzavotlar</h3>
+                </a>
+
+                <a href="#" class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?q=80&w=300" alt="Sut">
+                    <h3>Sut Mahsulotlari</h3>
+                </a>
+
+                <a href="#" class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?q=80&w=300" alt="Go'sht">
+                    <h3>Yangi Go'sht va Qiymalar</h3>
+                </a>
+
+                <a href="#" class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=300" alt="Non">
+                    <h3>Issiq Non va Pishiriqlar</h3>
+                </a>
+
+                <a href="#" class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=300" alt="Ichimliklar">
+                    <h3>Salqin Ichimliklar</h3>
+                </a>
+
+                <a href="#" class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=300" alt="Shirinliklar">
+                    <h3>Shirinliklar va Tortlar</h3>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. PRODUCTS SECTION 1: HAFTA TAKLIFLARI (WEEKLY DEALS)
+         ========================================================================== -->
+    <section id="offers" class="products-section">
+        <div class="container">
+            <div class="section-heading-with-timer">
+                <h2>Hafta Takliflari ⚡</h2>
+                <div class="countdown-timer">
+                    <span>Aksiya tugashiga:</span>
+                    <span class="timer-box">02 kun</span>
+                    <span class="timer-box">14 soat</span>
+                    <span class="timer-box">45 daq</span>
+                </div>
+            </div>
+
+            <div class="products-grid">
+
+                <!-- Mahsulot 1 -->
+                <article class="product-card">
+                    <div class="product-badge-group">
+                        <span class="badge badge-discount">-25%</span>
+                        <span class="badge badge-plus">+1200 bonus</span>
+                    </div>
+                    <button class="favorite-btn">❤️</button>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?q=80&w=400" alt="Sut">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Sut Mahsulotlari</span>
+                        <h3 class="product-title">Nestle Sut 3.2% Yo'g'lilik 1 litr</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(142)</span>
+                        </div>
+                        <div class="product-price-block">
+                            <div class="prices">
+                                <span class="old-price">16 000 so'm</span>
+                                <span class="current-price">11 990 so'm</span>
+                            </div>
+                            <button class="add-cart-btn">+ Qo'shish</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mahsulot 2 -->
+                <article class="product-card">
+                    <div class="product-badge-group">
+                        <span class="badge badge-discount">-18%</span>
+                    </div>
+                    <button class="favorite-btn">❤️</button>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?q=80&w=400" alt="Banan">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Mevalar</span>
+                        <h3 class="product-title">Ekvador Banan Saralangan 1 kg</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(380)</span>
+                        </div>
+                        <div class="product-price-block">
+                            <div class="prices">
+                                <span class="old-price">22 000 so'm</span>
+                                <span class="current-price">17 990 so'm</span>
+                            </div>
+                            <button class="add-cart-btn">+ Qo'shish</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mahsulot 3 -->
+                <article class="product-card">
+                    <div class="product-badge-group">
+                        <span class="badge badge-hit">Xit Sotuv</span>
+                        <span class="badge badge-plus">+2000 bonus</span>
+                    </div>
+                    <button class="favorite-btn">❤️</button>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?q=80&w=400" alt="Sariyog'">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Sut Mahsulotlari</span>
+                        <h3 class="product-title">President Sariyog' 82% 200 gr</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(215)</span>
+                        </div>
+                        <div class="product-price-block">
+                            <div class="prices">
+                                <span class="old-price">38 000 so'm</span>
+                                <span class="current-price">31 500 so'm</span>
+                            </div>
+                            <button class="add-cart-btn">+ Qo'shish</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mahsulot 4 -->
+                <article class="product-card">
+                    <div class="product-badge-group">
+                        <span class="badge badge-discount">-30%</span>
+                    </div>
+                    <button class="favorite-btn">❤️</button>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=400" alt="Coca-Cola">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Ichimliklar</span>
+                        <h3 class="product-title">Coca-Cola Classic Gazlangan Ichimlik 1.5L</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(512)</span>
+                        </div>
+                        <div class="product-price-block">
+                            <div class="prices">
+                                <span class="old-price">14 000 so'm</span>
+                                <span class="current-price">9 800 so'm</span>
+                            </div>
+                            <button class="add-cart-btn">+ Qo'shish</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mahsulot 5 -->
+                <article class="product-card">
+                    <div class="product-badge-group">
+                        <span class="badge badge-plus">+1500 bonus</span>
+                    </div>
+                    <button class="favorite-btn">❤️</button>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?q=80&w=400" alt="Sabzi">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Sabzavotlar</span>
+                        <h3 class="product-title">Yangi Yuvilgan Sabzi Qopda 1 kg</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(95)</span>
+                        </div>
+                        <div class="product-price-block">
+                            <div class="prices">
+                                <span class="old-price">6 500 so'm</span>
+                                <span class="current-price">4 500 so'm</span>
+                            </div>
+                            <button class="add-cart-btn">+ Qo'shish</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mahsulot 6 -->
+                <article class="product-card">
+                    <div class="product-badge-group">
+                        <span class="badge badge-discount">-15%</span>
+                    </div>
+                    <button class="favorite-btn">❤️</button>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?q=80&w=400" alt="Go'sht">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Go'sht</span>
+                        <h3 class="product-title">Mol Go'shti Laahm (Lula uchun) 1 kg</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(310)</span>
+                        </div>
+                        <div class="product-price-block">
+                            <div class="prices">
+                                <span class="old-price">115 000 so'm</span>
+                                <span class="current-price">97 900 so'm</span>
+                            </div>
+                            <button class="add-cart-btn">+ Qo'shish</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mahsulot 7 -->
+                <article class="product-card">
+                    <div class="product-badge-group">
+                        <span class="badge badge-hit">Tavsiya</span>
+                    </div>
+                    <button class="favorite-btn">❤️</button>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=400" alt="Non">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Non Mahsulotlari</span>
+                        <h3 class="product-title">Toshkent Samarqand Noni Issiq 1 dona</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(620)</span>
+                        </div>
+                        <div class="product-price-block">
+                            <div class="prices">
+                                <span class="old-price">6 000 so'm</span>
+                                <span class="current-price">4 800 so'm</span>
+                            </div>
+                            <button class="add-cart-btn">+ Qo'shish</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mahsulot 8 -->
+                <article class="product-card">
+                    <div class="product-badge-group">
+                        <span class="badge badge-discount">-20%</span>
+                        <span class="badge badge-plus">+800 bonus</span>
+                    </div>
+                    <button class="favorite-btn">❤️</button>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1559181567-c3190ca9959b?q=80&w=400" alt="Olma">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Mevalar</span>
+                        <h3 class="product-title">Qizil Fuji Olma Shirin 1 kg</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(180)</span>
+                        </div>
+                        <div class="product-price-block">
+                            <div class="prices">
+                                <span class="old-price">18 000 so'm</span>
+                                <span class="current-price">14 400 so'm</span>
+                            </div>
+                            <button class="add-cart-btn">+ Qo'shish</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mahsulot 9 -->
+                <article class="product-card">
+                    <div class="product-badge-group">
+                        <span class="badge badge-plus">+3000 bonus</span>
+                    </div>
+                    <button class="favorite-btn">❤️</button>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?q=80&w=400" alt="Guruch">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Baqqollik</span>
+                        <h3 class="product-title">Lazer Guruch Palov uchun Saralangan 1 kg</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(430)</span>
+                        </div>
+                        <div class="product-price-block">
+                            <div class="prices">
+                                <span class="old-price">28 000 so'm</span>
+                                <span class="current-price">23 900 so'm</span>
+                            </div>
+                            <button class="add-cart-btn">+ Qo'shish</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mahsulot 10 -->
+                <article class="product-card">
+                    <div class="product-badge-group">
+                        <span class="badge badge-discount">-10%</span>
+                    </div>
+                    <button class="favorite-btn">❤️</button>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?q=80&w=400" alt="Sharbat">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Ichimliklar</span>
+                        <h3 class="product-title">Crafers Olma Sharbati Tabiiy 1L</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(88)</span>
+                        </div>
+                        <div class="product-price-block">
+                            <div class="prices">
+                                <span class="old-price">13 000 so'm</span>
+                                <span class="current-price">11 700 so'm</span>
+                            </div>
+                            <button class="add-cart-btn">+ Qo'shish</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         7. KORZINKA PLUS LOYALTY CARD BANNER
+         ========================================================================== -->
+    <section class="loyalty-banner-section">
+        <div class="container">
+            <div class="loyalty-card-box">
+                <div class="loyalty-info">
+                    <span class="badge-card">KESHBEK VA KARTALAR</span>
+                    <h2>Korzinka Plus — Har bir xarid o'z foydasini keltiradi!</h2>
+                    <p>Virtual kartani ilovamizda bir zumda bepul oching va har bir supermarket va onlayn buyurtmangizdan keshbek to'plang.</p>
+                    <ul class="loyalty-benefits">
+                        <li>✔️ Xarid summasidan 3% gacha keshbek</li>
+                        <li>✔️ Tug'ilgan kuningizda erkin sovg'alar</li>
+                        <li>✔️ Shaxsiy chegirmalar va aksiyalar</li>
+                    </ul>
+                    <button class="loyalty-btn">Kartani Bepul Olish</button>
+                </div>
+                <div class="loyalty-graphic">
+                    <div class="virtual-card">
+                        <div class="v-card-top">
+                            <span class="v-logo">korzinka <span>PLUS</span></span>
+                            <span class="v-chip">💳</span>
+                        </div>
+                        <div class="v-card-number">•••• •••• •••• 2026</div>
+                        <div class="v-card-bottom">
+                            <span>Mijoz: Bekzod Rahimov</span>
+                            <span class="v-points">14 500 ball</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         8. RECIPES & IDEAS SECTION (KORZINKA RETSEPTLARI)
+         ========================================================================== -->
+    <section class="recipes-section">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Oshxona G'oyalari va Mazali Retseptlar 🍳</h2>
+            </div>
+            <div class="recipes-grid">
+
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=400" alt="Salat">
+                    <div class="recipe-content">
+                        <span class="recipe-time">⏱️ 15 daqiqa</span>
+                        <h3>Beshdaqiqalik Yangi Avokado Salati</h3>
+                        <p>Barcha masalliqlarni Korzinka Go orqali bir tugma bilan buyurtma qiling.</p>
+                        <a href="#" class="recipe-link">Retseptni ko'rish &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=400" alt="Kebab">
+                    <div class="recipe-content">
+                        <span class="recipe-time">⏱️ 40 daqiqa</span>
+                        <h3>Xushbo'y Ziravorli Go'shtli Steyk</h3>
+                        <p>Mol go'shtining eng yumshoq qismlarini arzon narxda tanlang.</p>
+                        <a href="#" class="recipe-link">Retseptni ko'rish &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=400" alt="Pitsa">
+                    <div class="recipe-content">
+                        <span class="recipe-time">⏱️ 25 daqiqa</span>
+                        <h3>Uy Sharoitida Italyancha Pitsa</h3>
+                        <p>Maxsus pishloq va souslar to'plami bilan tez va oson tayyorlang.</p>
+                        <a href="#" class="recipe-link">Retseptni ko'rish &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         9. FOOTER
+         ========================================================================== -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <!-- 1-ustun -->
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-text">korzinka</span>
+                    </div>
+                    <p class="footer-about">
+                        «Korzinka» — O'zbekistondagi eng yirik supermarketlar tarmog'i. Yuqori sifat, keng assortiment va qulay narxlar.
+                    </p>
+                    <div class="call-center">
+                        <span>Mijozlarni qo'llab-quvvatlash:</span>
+                        <a href="tel:781401414" class="phone-number">+998 (78) 140-14-14</a>
+                    </div>
+                </div>
+
+                <!-- 2-ustun -->
+                <div class="footer-col">
+                    <h4>Mijozlarga</h4>
+                    <ul>
+                        <li><a href="#">Korzinka Plus Keshbek</a></li>
+                        <li><a href="#">Yetkazib berish shartlari</a></li>
+                        <li><a href="#">To'lov usullari</a></li>
+                        <li><a href="#">Mahsulotni qaytarish</a></li>
+                        <li><a href="#">Savol va javoblar</a></li>
+                    </ul>
+                </div>
+
+                <!-- 3-ustun -->
+                <div class="footer-col">
+                    <h4>Kompaniya</h4>
+                    <ul>
+                        <li><a href="#">Biz haqimizda</a></li>
+                        <li><a href="#">Supermarketlar manzillari</a></li>
+                        <li><a href="#">Vakansiyalar va Karera</a></li>
+                        <li><a href="#">Yangiliklar va Press-relizlar</a></li>
+                        <li><a href="#">Tenderlar va Hamkorlik</a></li>
+                    </ul>
+                </div>
+
+                <!-- 4-ustun -->
+                <div class="footer-col">
+                    <h4>Korzinka App Ilovasi</h4>
+                    <p class="app-desc">Ilovani yuklab oling va mahsulotlarni uyingizga tezkor buyurtma qiling!</p>
+                    <div class="footer-app-badges">
+                        <a href="#" class="app-badge">📱 App Store</a>
+                        <a href="#" class="app-badge">🤖 Google Play</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#">Telegram</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom-bar">
+                <div class="legal-links">
+                    <a href="#">Ommaviy oferta</a>
+                    <a href="#">Maxfiylik siyosati</a>
+                    <a href="#">Sayt xaritasi</a>
+                </div>
+                <p>&copy; 2026 «Anglesey Food» MCHJ XK. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
